@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIdlyaKursovoy", "APIdlyaKursovoy\APIdlyaKursovoy.csproj", "{978AA321-9277-4BA9-9D87-CB4CBAD31412}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KursClient", "KursClient\KursClient.csproj", "{9850AA89-0B60-447F-802F-A4261FB569EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{978AA321-9277-4BA9-9D87-CB4CBAD31412}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{978AA321-9277-4BA9-9D87-CB4CBAD31412}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{978AA321-9277-4BA9-9D87-CB4CBAD31412}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{978AA321-9277-4BA9-9D87-CB4CBAD31412}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9850AA89-0B60-447F-802F-A4261FB569EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9850AA89-0B60-447F-802F-A4261FB569EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9850AA89-0B60-447F-802F-A4261FB569EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9850AA89-0B60-447F-802F-A4261FB569EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E21B64F-E4D1-4E82-882E-C96B2B6EF8E3}
+	EndGlobalSection
+EndGlobal

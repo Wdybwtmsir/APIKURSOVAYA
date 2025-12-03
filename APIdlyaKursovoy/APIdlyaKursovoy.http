@@ -1,0 +1,6 @@
+@APIdlyaKursovoy_HostAddress = http://localhost:5280
+
+GET {{APIdlyaKursovoy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
